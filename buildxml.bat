@@ -1,0 +1,1 @@
+npx repomix --ignore "npx repomix --ignore ".dart_tool,build,.gradle,.kotlin,GotoHPAuto/gradle,assets,GotoHPAuto/app/build,GotoHPAuto/libs"
