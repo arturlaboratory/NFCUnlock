@@ -56,3 +56,27 @@ The images below are copied unchanged from the supplied screenshots archive.
 ## Project status
 
 The repository is a source snapshot prepared from the supplied project archive. It has not been independently built or tested as part of packaging. Hardware- and OS-specific behavior must be validated on the target device.
+
+---
+
+## Contact
+
+Have questions, found a bug, or want to discuss collaboration?
+
+**Developer:** Artur
+
+**Email:** [arturdevelop@outlook.com](mailto:arturdevelop@outlook.com)
+
+Feel free to contact me regarding bug reports, suggestions, improvements, or collaboration opportunities.
+
+---
+
+## Контакты
+
+Есть вопросы, нашли ошибку или хотите обсудить сотрудничество?
+
+**Разработчик:** Artur
+
+**Электронная почта:** [arturdevelop@outlook.com](mailto:arturdevelop@outlook.com)
+
+Буду рад сообщениям об ошибках, предложениям по улучшению проекта и предложениям о сотрудничестве.
